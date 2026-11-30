@@ -1,0 +1,20 @@
+==================================================
+            AUTOSTOCK CAR RENTAL SYSTEM           
+           OFFICIAL TRANSACTION RECEIPT           
+==================================================
+Rental ID          : R-107
+Status             : Completed
+--------------------------------------------------
+Customer           : Luke Consorte (C-110)
+Vehicle            : Mitsubishi Xpander [XYZ-5678]
+--------------------------------------------------
+Rent Date          : 2026-11-28
+Duration           : 4 day(s)
+Expected Return    : 2026-12-02
+--------------------------------------------------
+Daily Rate         : PHP 3500.00
+Base Rental Total  : PHP 14000.00
+==================================================
+GRAND TOTAL        : PHP 14000.00
+==================================================
+         Thank you for choosing AutoStock!        

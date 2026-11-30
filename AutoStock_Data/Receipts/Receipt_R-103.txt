@@ -1,0 +1,20 @@
+==================================================
+            AUTOSTOCK CAR RENTAL SYSTEM           
+           OFFICIAL TRANSACTION RECEIPT           
+==================================================
+Rental ID          : R-103
+Status             : Completed
+--------------------------------------------------
+Customer           : Therese Benitez (C-108)
+Vehicle            : Suzuki Jimny [NQS-7658]
+--------------------------------------------------
+Rent Date          : 2026-11-28
+Duration           : 1 day(s)
+Expected Return    : 2026-11-29
+--------------------------------------------------
+Daily Rate         : PHP 3000.00
+Base Rental Total  : PHP 3000.00
+==================================================
+GRAND TOTAL        : PHP 3000.00
+==================================================
+         Thank you for choosing AutoStock!        

@@ -1,0 +1,19 @@
+
+                  AutoStock Car Rental Services
+                       Car Rental Receipt
+ -------------------------------------------------------------
+
+   Rental ID:            R-101
+   Customer:             Maria Santos (C-102)
+   Vehicle:              Mitsubishi Xpander [XYZ-5678]
+   Rent Date:            2026-11-28
+   Days:                 2
+   Expected Return Date: 2026-11-30
+   Daily Rate:           PHP 3500.00
+   Actual Return Date:   2026-11-28
+   Overdue Days:         0 day(s)
+   Late Penalty Fee:     PHP 0.00
+
+ -------------------------------------------------------------
+
+   Total:                PHP 7000.00

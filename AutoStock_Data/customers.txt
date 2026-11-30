@@ -1,0 +1,11 @@
+C-101|Juan Cruz|09171234567|N01-23-456789|Legazpi City
+C-102|Maria Santos|09189876543|N02-34-567890|Daraga, Albay
+C-103|Rene Domingo|09628392617|N03-24-835529|Tabaco City
+C-104|Jestoni Pacheco|09533820392|N04-35-352862|Santo Domingo, Albay
+C-105|Jose Garcia|09887257836|N05-40-932730|Malilipot, Albay
+C-106|Christine Lladones|09647583926|N06-46-299763|Legazpi City
+C-107|Howard Jake Diaz|09443526718|N07-48-001703|Daraga, Albay
+C-108|Therese Benitez|09463728888|N08-49-889066|Tabaco City
+C-109|Denise Martinez|09657382917|N09-66-232160|Daraga, Albay
+C-110|Luke Consorte|09273826182|N10-21-299763|Guionobatan, Albay
+C-111|Mia Jane Arcilla|09612435287|N11-16-232230|Daraga, Albay

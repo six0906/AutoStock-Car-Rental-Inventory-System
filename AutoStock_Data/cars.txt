@@ -1,0 +1,23 @@
+ABC-1234|Automatic|5|Toyota|Vios|2023|2500.0|Available
+XYZ-5678|Automatic|7|Mitsubishi|Xpander|2024|3500.0|Available
+DEF-9012|Automatic|5|Honda|Civic|2022|3200.0|Available
+NCX-4821|Automatic|7|Toyota|Veloz|2023|3500.0|Available
+DAL-7156|Manual|5|Toyota|Hilux|2021|4800.0|Available
+NGB-3094|Automatic|5|Toyota|Vios|2022|1800.0|Available
+EAF-6840|Manual|8|Mitsubishi|L300|2020|5000.0|Available
+NDM-1937|Automatic|5|Mitsubishi|Mirage G4|2021|1800.0|Available
+NFR-2468|Manual|5|Honda|City|2021|1800.0|Available
+ABT-8315|Manual|5|Honda|BR-V|2022|3500.0|Available
+NHK-9072|Automatic|7|Honda|Civic|2022|3500.0|Available
+DCP-3659|Manual|8|Nissan|Serena|2022|4800.0|Available
+NJL-4180|Automatic|5|Nissan|Almera|2021|1800.0|Available
+EBH-7523|Manual|8|Nissan|Urvan|2020|5500.0|Available
+NKV-1264|Automatic|8|Ford|Expedition|2023|6500.0|Available
+CAZ-5807|Automatic|5|Ford|Ranger|2021|4500.0|Available
+NLD-6931|Manual|5|Ford|F150|2019|1500.0|Available
+NMG-2745|Manual|5|Hyundai|Accent|2019|1800.0|Available
+NPR-8396|Automatic|5|Hyundai|Creta|2023|3000.0|Maintenance
+ABY-4012|Automatic|7|Hyundai|Reina|2023|3200.0|Available
+NQS-7658|Automatic|4|Suzuki|Jimny|2022|3000.0|Available
+DEW-1583|Manual|7|Suzuki|Jimny|2022|3200.0|Available
+NRC-9247|Automatic|5|Suzuki|Swift|2021|1900.0|Available

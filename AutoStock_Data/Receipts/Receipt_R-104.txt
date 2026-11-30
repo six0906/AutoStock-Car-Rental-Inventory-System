@@ -1,0 +1,16 @@
+
+                  AutoStock Car Rental Services
+                       Car Rental Receipt
+ -------------------------------------------------------------
+
+   Rental ID:            R-104
+   Customer:             Rene Domingo (C-103)
+   Vehicle:              Hyundai Accent [NMG-2745]
+   Rent Date:            2026-11-24
+   Days:                 2
+   Expected Return Date: 2026-11-26
+   Daily Rate:           PHP 1800.00
+
+ -------------------------------------------------------------
+
+   Total:                PHP 3600.00

@@ -1,0 +1,20 @@
+==================================================
+            AUTOSTOCK CAR RENTAL SYSTEM           
+           OFFICIAL TRANSACTION RECEIPT           
+==================================================
+Rental ID          : R-106
+Status             : Completed
+--------------------------------------------------
+Customer           : Jestoni Pacheco (C-104)
+Vehicle            : Toyota Veloz [NCX-4821]
+--------------------------------------------------
+Rent Date          : 2026-11-28
+Duration           : 5 day(s)
+Expected Return    : 2026-12-03
+--------------------------------------------------
+Daily Rate         : PHP 3500.00
+Base Rental Total  : PHP 17500.00
+==================================================
+GRAND TOTAL        : PHP 17500.00
+==================================================
+         Thank you for choosing AutoStock!        

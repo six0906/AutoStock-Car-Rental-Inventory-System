@@ -1,0 +1,16 @@
+
+                  AutoStock Car Rental Services
+                       Car Rental Receipt
+ -------------------------------------------------------------
+
+   Rental ID:            R-102
+   Customer:             Maria Santos (C-102)
+   Vehicle:              Toyota Vios [ABC-1234]
+   Rent Date:            2026-11-28
+   Days:                 5
+   Expected Return Date: 2026-12-03
+   Daily Rate:           PHP 2500.00
+
+ -------------------------------------------------------------
+
+   Total:                PHP 12500.00

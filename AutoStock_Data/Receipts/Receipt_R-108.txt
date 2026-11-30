@@ -1,0 +1,23 @@
+==================================================
+            AUTOSTOCK CAR RENTAL SYSTEM           
+           OFFICIAL TRANSACTION RECEIPT           
+==================================================
+Rental ID          : R-108
+Status             : Completed
+--------------------------------------------------
+Customer           : Rene Domingo (C-103)
+Vehicle            : Toyota Veloz [NCX-4821]
+--------------------------------------------------
+Rent Date          : 2026-11-28
+Duration           : 4 day(s)
+Expected Return    : 2026-12-02
+Actual Return      : 2026-12-05
+--------------------------------------------------
+Daily Rate         : PHP 3500.00
+Base Rental Total  : PHP 14000.00
+Overdue Days       : 3 day(s)
+Late Penalty Fee   : PHP 10500.00
+==================================================
+GRAND TOTAL        : PHP 24500.00
+==================================================
+         Thank you for choosing AutoStock!        

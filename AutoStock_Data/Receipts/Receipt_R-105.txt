@@ -1,0 +1,20 @@
+==================================================
+            AUTOSTOCK CAR RENTAL SYSTEM           
+           OFFICIAL TRANSACTION RECEIPT           
+==================================================
+Rental ID          : R-105
+Status             : Completed
+--------------------------------------------------
+Customer           : Jose Garcia (C-105)
+Vehicle            : Mitsubishi L300 [EAF-6840]
+--------------------------------------------------
+Rent Date          : 2026-11-28
+Duration           : 3 day(s)
+Expected Return    : 2026-12-01
+--------------------------------------------------
+Daily Rate         : PHP 5000.00
+Base Rental Total  : PHP 15000.00
+==================================================
+GRAND TOTAL        : PHP 15000.00
+==================================================
+         Thank you for choosing AutoStock!        
