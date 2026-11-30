@@ -146,8 +146,10 @@ GRAND TOTAL        : PHP 24500.00
 
 ## Contributors
 
-- _Add your team members' names here_
-
-## License
-
-_Add a license here, or remove this section if not needed._
+| Name | GitHub |
+|------|--------|
+| Adrian | [six0906](https://github.com/six0906) |
+| Lance | [anthro-kafka](https://github.com/anthro-kafka) |
+| Harrison | [Ellioo-037](https://github.com/Ellioo-037) |
+| Francis | [gxstardust](https://github.com/gxstardust) |
+| Angeline | [cisiw](https://github.com/cisiw) |
